@@ -2,7 +2,7 @@
 
 ![status-Em_Desenvolvimento](https://img.shields.io/badge/status-Em_Desenvolvimento-yellow?style=for-the-badge&logoColor=white)
 
-Um acampamento em uma ilha onde ha zombies onde o objetivo e esterminalos
+Um acampamento em uma ilha onde ha zombies onde o objetivo e exterminalos
 
 ---
 ## 📚 Aprendizados
@@ -43,4 +43,3 @@ git clone https://github.com/adcity-source/a-tumba-dos-mortos
 ## 👩🏻‍💻 Autor(es)
 - [@adcity-source](https://github.com/adcity-source)
 
-# a-tumba-dos-mortos
